@@ -2,5 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
   "buildCommand": "vite build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/rep",
+      "destination": "https://futureproof-lilac.vercel.app",
+      "permanent": false
+    },
+    {
+      "source": "/rep/:path*",
+      "destination": "https://futureproof-lilac.vercel.app/:path*",
+      "permanent": false
+    }
+  ]
 }
