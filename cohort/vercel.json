@@ -3,16 +3,14 @@
   "framework": "vite",
   "buildCommand": "vite build",
   "outputDirectory": "dist",
-  "redirects": [
+  "rewrites": [
     {
       "source": "/rep",
-      "destination": "https://futureproof-lilac.vercel.app",
-      "permanent": false
+      "destination": "https://futureproof-lilac.vercel.app/rep"
     },
     {
       "source": "/rep/:path*",
-      "destination": "https://futureproof-lilac.vercel.app/:path*",
-      "permanent": false
+      "destination": "https://futureproof-lilac.vercel.app/rep/:path*"
     }
   ]
 }
